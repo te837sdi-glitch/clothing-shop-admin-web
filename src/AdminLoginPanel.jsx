@@ -85,7 +85,7 @@ function AdminLoginPanel({setAuthorized, setAdmin}) {
 
   return (
     <div className='AdminLoginPanel'>
-        <img src='../public/logo.jpg' alt="" />
+        <img src='/logo.jpg' alt="" />
         <form className='AdminLoginPanelForm'>
 
             <label htmlFor="email">Email:</label>
